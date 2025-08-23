@@ -37,10 +37,6 @@ I certainly am not a welding wiz. I think I can navigate around welding specs de
 
 I think welding is my biggest, current passion. Especially from an engineering leadership standpoint. Weld program management can be deeply frustrating but interesting if you like learning about how people work within a system.
 
-Here is a test image related to the topic:
-![Welder](/IncoLord.github.io/assets/lib/Welder.jpg) 
-_"Welding Titanium" by Kirt Edblom is licensed under CC BY-SA 2.0._
-
 ### Thermal Spray
 
 My experience with thermal spray is limited mostly to the quality control side. I have quite a few years doing metallography and tensile testing.
