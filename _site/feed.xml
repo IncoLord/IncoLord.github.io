@@ -1,0 +1,49 @@
+
+
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>http://localhost:4000/</id>
+  <title>IncoLord</title>
+  <subtitle>A blog about materials engineering and digital publishing</subtitle>
+  <updated>2025-08-23T13:17:37-04:00</updated>
+  <author>
+    <name>IncoLord</name>
+    <uri>http://localhost:4000/</uri>
+  </author>
+  <link rel="self" type="application/atom+xml" href="http://localhost:4000/feed.xml"/>
+  <link rel="alternate" type="text/html" hreflang="en"
+    href="http://localhost:4000/"/>
+  <generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator>
+  <rights> © 2025 IncoLord </rights>
+  <icon>/assets/img/favicons/favicon.ico</icon>
+  <logo>/assets/img/favicons/favicon-96x96.png</logo>
+
+
+  
+  <entry>
+    <title>Hello IncoHeads</title>
+    <link href="http://localhost:4000/posts/Hello_IncoHeads/" rel="alternate" type="text/html" title="Hello IncoHeads" />
+    <published>2025-08-21T11:33:00-04:00</published>
+  
+    <updated>2025-08-23T13:03:50-04:00</updated>
+  
+    <id>http://localhost:4000/posts/Hello_IncoHeads/</id>
+    <content type="text/html" src="http://localhost:4000/posts/Hello_IncoHeads/" />
+    <author>
+      <name>IncoLord</name>
+    </author>
+
+  
+    
+    <category term="Personal" />
+    
+    <category term="Introduction" />
+    
+  
+
+  <summary>Welcome!  Welcome to my blog. You are likely seeing this by accident, as I have minimal direction for this website.  My Story  This all began due to an interest in moderninizing systems at my workplace. We are very much in the dark ages and I started to explore things such as DITA, sharepoint, AI, and more tools.  I have to admit, I am not “tech savvy” in the developer sense. I do have light ex...</summary>
+
+  </entry>
+
+</feed>
+
+
