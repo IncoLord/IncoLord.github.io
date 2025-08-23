@@ -16,8 +16,6 @@ I have to admit, I am not "tech savvy" in the developer sense. I do have light e
 
 I stumbled upon Jekyll while looking up alternates to DITA. It was Tom Johnson's blog [I'd Rather be Writing](https://idratherbewriting.com/aboutme/). Like most fledgling computer dweebs, I did little research and was more interested in things I could mess with for free today.
 
-[comment]: <Input a hyberlink to the blog above>
-
 It was through [TechnoTim's blog](https://technotim.live/posts/jekyll-docs-site/) and video on Jekyll that I decided to just commit to using it. You'll notice that we are both using the [Chirpy Template](https://chirpy.cotes.page/posts/getting-started/). So anyway, what started as a journey spurred more by an interest in learning content reuse turned into a journey about static webpage publishing and learning Markdown.
 
 As such, I decided to start with a blog about metallurgical topics. It is a field that I find facsinating. At the same time though, I might explore more of the capabilities of Jekyll and Markdown. 
